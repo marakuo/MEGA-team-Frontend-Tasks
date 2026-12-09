@@ -1,0 +1,281 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Lilita One", sans-serif;
+
+}
+
+/* fonts
+  font-family: "Lilita One", sans-serif;}
+    font-family: "Zeyada", cursive;
+
+
+ */
+/* start header-home-section */
+.home-header {
+    background-image:
+        linear-gradient(to bottom, rgba(46, 30, 19, 0.85), rgba(64, 41, 25, 0.7), rgba(21, 13, 8, 0.5)),
+        url(../assets/home-page.jfif);
+    background-size: cover;
+    background-position: bottom;
+    height: 500px;
+}
+
+
+
+/* start nav */
+.nav-section {
+    background-color: #634531;
+    height: 70px;
+    border-bottom: #DFCCBF solid 5px;
+    padding-left: 56px;
+
+}
+
+.nav-section h2 {
+    color: #DFCCBF;
+    display: inline;
+    width: fit-content;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+
+.nav-links {
+    display: inline-block;
+
+
+    margin-top: 25px;
+    margin-left: 400px;
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #DFCCBF;
+    padding-right: 10px;
+    font-size: 16px;
+    font-family: "Zeyada", cursive;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+
+}
+
+
+/* end nav */
+
+.header-body {
+    text-align: center;
+    width: fit-content;
+    margin: auto;
+    margin-top: 100px;
+}
+
+.header-body h1 {
+    font-size: 60px;
+    color: #f6d9c6;
+    font-family: "Lilita One", sans-serif;
+}
+
+.header-body p {
+    font-size: 40px;
+    font-family: "Zeyada", cursive;
+    color: white;
+    margin-bottom: 50px;
+
+
+
+}
+
+.header-body a {
+    text-decoration: none;
+    background-color: #DFCCBF;
+    color: #634531;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 20px;
+
+
+}
+
+.header-body a:hover {
+    background-color: #634531;
+    color: #DFCCBF;
+    border: solid 5px #DFCCBF;
+}
+
+/* end header-home-section */
+/* start of menu section */
+.menu {
+    text-align: center;
+    padding-top: 30px;
+    background-color: #D3B9A7;
+    padding-bottom:100px;
+
+
+}
+
+.menu h1 {
+    padding: 10px 20px;
+    letter-spacing: 2px;
+    color: #634531;
+    font-size: 40px;
+
+}
+.menu h1 span{
+    color:#D3B9A7;
+    background-color: #634531;
+    padding: 3px;
+    border-radius: 3px;
+
+}
+
+.menu p {
+    font-family: "Zeyada", cursive;
+    color:#563D2B;
+    font-size:20px;
+    padding-bottom:20px;
+
+}
+
+.card {
+    display: inline-block;
+    width: 30%;
+    min-height: 180px;
+    padding: 10px;
+
+
+
+    text-align: center;
+
+
+}
+
+.card img {
+    width: 80%;
+    border-radius: 10px;
+
+
+}
+.card h3{
+    padding-top:20px;
+    letter-spacing: 2px;
+    color :#251A12;
+    
+
+    
+}
+.card h5{
+    color:#D3B9A7;
+    padding-top:10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    background-color: #251A12;
+    width: fit-content;
+    margin: auto;
+    padding: 7px;
+    margin-top: 10px;
+
+}
+
+/* end menu section */
+
+
+/* start workspace section */
+.work{
+     text-align: center;
+    padding-top: 30px;
+    background-color:#19110C;
+    padding-bottom: 80px;
+   
+    
+}
+.work h1{
+    padding: 10px 20px;
+    letter-spacing: 3px;
+    color:antiquewhite;
+    font-size: 40px;
+}
+
+.work h1 span{
+    color:#19110C;
+    background-color: #D3B9A7;
+    padding: 3px;
+    border-radius: 3px;
+}
+
+.work p{
+     font-family: "Zeyada", cursive;
+    color:white;
+    font-size:20px;
+    padding-bottom:20px;
+
+}
+.room{
+    display: inline-block;
+    width: 30%;
+    min-height: 180px;
+    padding: 15px;
+
+    text-align: center;
+    margin-bottom: 30px;
+}
+.room img{
+     width: 80%;
+    border-radius: 10px;
+}
+
+.rev{
+    background-color: #634531;
+    height:250px;
+    text-align: center;
+}
+.rev h2{
+     padding:20px;
+    letter-spacing: 3px;
+    font-size: 40px;
+    color:#D3B9A7;
+
+
+}
+.rev h2 span{
+    color:#19110C;
+    background-color: #D3B9A7;
+    padding: 3px;
+    border-radius: 3px;
+}
+.cust p{
+    color:#4A3425;
+     font-family: "Zeyada", cursive;
+     font-size: 20px;
+}
+.cust{
+    background-color: #D3B9A7;
+    display: inline-block;
+    width:40%;
+    margin-left: 10px;
+    padding:20px 10px;
+}
+.cust h3{
+    letter-spacing: 3px;
+    color:#19110C;
+    padding-bottom: 10px;
+}
+/* end workspace section */
+
+/* start footer */
+footer{
+    text-align: center;
+    background-color:#19110C; 
+    color: #D3B9A7;
+    padding: 20px;
+}
+footer p{
+         font-family: "Zeyada", cursive;
+         margin-top: 10px;
+
+}
+/* end footer */
